@@ -1,0 +1,14 @@
+{
+  "seed": 2029,
+  "constraint": "repair",
+  "crossover": "uniform",
+  "bits": "100101000001100010011010110111",
+  "utility": 1275,
+  "cost": 15950,
+  "power": 6250,
+  "conflicts": 0,
+  "over_budget": 0,
+  "over_power": 0,
+  "feasible": true,
+  "count": 14
+}

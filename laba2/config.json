@@ -1,0 +1,15 @@
+{
+  "seed": 2026,
+  "runs": 20,
+  "population": 80,
+  "generations": 150,
+  "crossover_probability": 0.9,
+  "mutation_rate": 0.0333333333,
+  "tournament": 3,
+  "elite": 2,
+  "budget": 16000,
+  "power_limit": 6500,
+  "penalty_budget": 2,
+  "penalty_power": 4,
+  "penalty_conflict": 250
+}
